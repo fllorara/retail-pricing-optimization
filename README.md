@@ -14,7 +14,7 @@ The analysis uses 1,560 store-week observations across 15 supermarket locations,
 3. Compared with the historical average retail price of $3.60, the recommended price is projected to increase weekly contribution profit by $2,460 (29.5%), as higher sales volume more than offsets the lower contribution profit per bottle
 
 ## Exploratory Data Analysis
-Before developing regression models, it is important to understand historical sales patterns and the factors associated with customer demand to identify a profitable pricing strategy for Mary's.
+Before building models, it is important to understand historical sales patterns and the factors associated with customer demand to identify a profitable pricing strategy for Mary's.
 
 *Table 1. Descriptive Statistics for Retail Price, Sales Volume, and Promotions*
 <p align="center">
@@ -42,7 +42,7 @@ However, promotional activity may also explain differences in sales volume. As n
 
 Beyond pricing and promotions, sales patterns also varied across store locations and seasons. The average weekly sales volume was generally highest in Season 1 across many stores, while sales in Seasons 2–4 were relatively consistent. Additioanlly, some stores, such as Store 137, maintained comparatively stable sales across all four seasons, whereas others experienced larger seasonal differences. These observations highlight the importance of accounting for both store level and seasonal differences when modeling customer demand.
 
-* Figure 3. Original and Log-Transformed Sales Volume Distributions*
+*Figure 3. Original and Log-Transformed Sales Volume Distributions*
 <p align="center">
 <img width="567" height="447" alt="image" src="https://github.com/user-attachments/assets/274b9e5b-d268-4b0d-bb06-603ebb7822aa" />
 </p>
