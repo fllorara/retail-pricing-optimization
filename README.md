@@ -12,6 +12,11 @@ The analysis uses 1,560 store-week observations across 15 supermarket locations,
 
 ### Exploratory Data Analysis
 <img width="184" height="191" alt="image" src="https://github.com/user-attachments/assets/745ec440-1761-4cc6-b5fe-eb0951483f88" />
+- **Mean:** The average retail price was \$3.60, and the average weekly sales volume per store was approximately 40,915 ounces. Promotional activity occurred in approximately 70% of store-week observations
+- **Median:** Half of the observations had a retail price at or below \$3.59, while the median weekly sales volume was 27,360 ounces
+- **Standard Deviation:** Retail prices had a standard deviation of \$0.35, while weekly sales volume showed substantial variation across stores and weeks, with a standard deviation of 49,216 ounces
+- **Minimum and Maximum:** Retail prices ranged from \$2.74 to \$4.18, while weekly sales volume ranged from 2,112 to 1,186,496 ounces
+- **Potential Outlier:** The maximum sales volume of 1,186,496 ounces was considerably higher than the median of 27,360 ounces, suggesting a potential outlier that requires further investigation before considering removal
 
 ### Regression Modeling & Evaluation
 
