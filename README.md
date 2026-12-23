@@ -1,6 +1,6 @@
 # Retail Pricing Strategy: Demand Modeling & Profit Optimization
 
-<img width="1658" height="551" alt="image" src="https://github.com/user-attachments/assets/2fb7d879-c670-4663-ac54-28f9c6466197" />
+<img width="1658" height="500" alt="image" src="https://github.com/user-attachments/assets/2fb7d879-c670-4663-ac54-28f9c6466197" />
 
 
 ## Project Background
