@@ -11,6 +11,7 @@ The analysis uses 1,560 store-week observations across 15 supermarket locations,
 3. Compared with the historical average retail price of $3.60, the recommended price is projected to increase weekly contribution profit by $2,460 (29.5%), as higher sales volume more than offsets the lower contribution profit per bottle
 
 ### Exploratory Data Analysis
+<img width="184" height="191" alt="image" src="https://github.com/user-attachments/assets/745ec440-1761-4cc6-b5fe-eb0951483f88" />
 
 ### Regression Modeling & Evaluation
 
