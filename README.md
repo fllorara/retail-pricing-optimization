@@ -26,7 +26,14 @@ The analysis uses 1,560 store-week observations across 15 supermarket locations,
 <img width="375" height="296" alt="image" src="https://github.com/user-attachments/assets/20283dbb-9f2b-4e71-92a6-ff9f77c54c7d" />
 </p>
 
+- Retail price and sales volume had a moderate negative correlation (r = −0.382), indicating that higher prices were generally associated with lower sales volume. However, this relationship does not necessarily imply causation
 
+*Figure 3: Relationship Between Store and Season*
+<p align="center">
+<img width="519" height="389" alt="image" src="https://github.com/user-attachments/assets/1207cdb8-cead-4418-a73a-aa323ec35cc7" />
+</p>
+
+- The average weekly sales volume was generally highest in Season 1 across many stores, while Seasons 2–4 were relatively more consistent. It also shows that some stores, such as Store 137, maintained comparatively stable sales across seasons, whereas others experienced larger seasonal differences
 
 
 ### Regression Modeling & Evaluation
