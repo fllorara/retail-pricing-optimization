@@ -11,11 +11,19 @@ The analysis uses 1,560 store-week observations across 15 supermarket locations,
 3. Compared with the historical average retail price of $3.60, the recommended price is projected to increase weekly contribution profit by $2,460 (29.5%), as higher sales volume more than offsets the lower contribution profit per bottle
 
 ### Exploratory Data Analysis
+Figure 1. Descriptive Statistics for Retail Price, Sales Volume, and Promotions
 <img width="184" height="191" alt="image" src="https://github.com/user-attachments/assets/745ec440-1761-4cc6-b5fe-eb0951483f88" />
 
 - Retail prices ranged from $2.74 to $4.18, with an average of $3.60
 - Weekly sales volume varied substantially across stores and weeks, with the maximum considerably higher than the median, suggesting a potential outlier
 - Promotional activity occurred in approximately 70% of store-week observations, highlighting the importance of accounting for promotions when modeling customer demand
+
+Figure 2: Relationship Between Retail Price and Sales Volume
+<img width="375" height="296" alt="image" src="https://github.com/user-attachments/assets/20283dbb-9f2b-4e71-92a6-ff9f77c54c7d" />
+
+
+
+
 
 ### Regression Modeling & Evaluation
 
