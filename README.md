@@ -11,7 +11,9 @@ The analysis uses 1,560 store-week observations across 15 supermarket locations,
 3. Compared with the historical average retail price of $3.60, the recommended price is projected to increase weekly contribution profit by $2,460 (29.5%), as higher sales volume more than offsets the lower contribution profit per bottle
 
 ### Exploratory Data Analysis
-*Figure 1. Descriptive Statistics for Retail Price, Sales Volume, and Promotions*
+Before developing regression models, it is important to understand historical sales patterns and the factors associated with customer demand to identify a profitable pricing strategy for Mary's.
+
+*Table 1. Descriptive Statistics for Retail Price, Sales Volume, and Promotions*
 <p align="center">
 <img width="184" height="191" alt="image" src="https://github.com/user-attachments/assets/745ec440-1761-4cc6-b5fe-eb0951483f88" />
 </p>
@@ -21,22 +23,32 @@ The analysis uses 1,560 store-week observations across 15 supermarket locations,
 - Weekly sales volume varied substantially across stores and weeks, with the maximum considerably higher than the median, suggesting a potential outlier
 - Promotional activity occurred in approximately 70% of store-week observations, highlighting the importance of accounting for promotions when modeling customer demand
 
-*Figure 2: Relationship Between Retail Price and Sales Volume*
+*Figure 1: Relationship Between Retail Price and Sales Volume*
 <p align="center">
 <img width="375" height="296" alt="image" src="https://github.com/user-attachments/assets/20283dbb-9f2b-4e71-92a6-ff9f77c54c7d" />
 </p>
 
-- Retail price and sales volume had a moderate negative correlation (r = −0.382), indicating that higher prices were generally associated with lower sales volume. However, this relationship does not necessarily imply causation
+Retail price and sales volume had a moderate negative correlation (r = −0.382), indicating that higher prices were generally associated with lower sales volume. Understanding how customer demand relates to changes in retail prices is an important step toward optimizing pricing.
 
-*Figure 3: Relationship Between Store and Season*
+However, promotional activity may also explain differences in sales volume. As noted earlier, promotional periods had approximately 34% higher average sales volume but also coincided with lower retail prices. This highlights the importance of accounting for both price and promotional activity in the regression models to better understand their individual relationships with customer demand.
+
+*Figure 2: Relationship Between Store and Season*
 <p align="center">
 <img width="519" height="389" alt="image" src="https://github.com/user-attachments/assets/1207cdb8-cead-4418-a73a-aa323ec35cc7" />
 </p>
 
-- The average weekly sales volume was generally highest in Season 1 across many stores, while Seasons 2–4 were relatively more consistent. It also shows that some stores, such as Store 137, maintained comparatively stable sales across seasons, whereas others experienced larger seasonal differences
+Beyond pricing and promotions, sales patterns also varied across store locations and seasons. The average weekly sales volume was generally highest in Season 1 across many stores, while sales in Seasons 2–4 were relatively consistent. Additioanlly, some stores, such as Store 137, maintained comparatively stable sales across all four seasons, whereas others experienced larger seasonal differences. These observations highlight the importance of accounting for both store level and seasonal differences when modeling customer demand.
 
+* Figure 3. Original and Log-Transformed Sales Volume Distributions*
+<p align="center">
+<img width="567" height="447" alt="image" src="https://github.com/user-attachments/assets/274b9e5b-d268-4b0d-bb06-603ebb7822aa" />
+</p>
+
+The original sales volume distribution is heavily right-skewed, with noticeable deviations from normality in the Q-Q plot. Applying a logarithmic transformation reduces skewness and produces a more symmetric distribution. This is also reflected in the Q-Q plot, where the observations align more closely with the reference line. These findings support exploring semi-log and log-log regression models.
 
 ### Regression Modeling & Evaluation
+
+
 
 ### Price & Profit Optimization
 
