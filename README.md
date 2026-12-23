@@ -28,9 +28,9 @@ Before developing regression models, it is important to understand historical sa
 <img width="375" height="296" alt="image" src="https://github.com/user-attachments/assets/20283dbb-9f2b-4e71-92a6-ff9f77c54c7d" />
 </p>
 
-Retail price and sales volume had a moderate negative correlation (r = −0.382), indicating that higher prices were generally associated with lower sales volume. Understanding how customer demand relates to changes in retail prices is an important step toward optimizing pricing.
+Retail price and sales volume had a moderate negative correlation (r = −0.382), indicating that higher prices were generally associated with lower sales volume. The relationship between retail price and customer demand is an important factor in determining the optimal retail price.
 
-However, promotional activity may also explain differences in sales volume. As noted earlier, promotional periods had approximately 34% higher average sales volume but also coincided with lower retail prices. This highlights the importance of accounting for both price and promotional activity in the regression models to better understand their individual relationships with customer demand.
+However, promotional activity may also explain differences in sales volume. As noted earlier, average sales volume was approximately 34% higher during promotional periods. However, retail prices were also lower during these periods, making it difficult to determine whether higher sales were driven by promotional activity, lower prices, or a combination of both.
 
 *Figure 2: Relationship Between Store and Season*
 <p align="center">
