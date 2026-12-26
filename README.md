@@ -31,9 +31,14 @@ Before building models, it is important to understand historical sales patterns 
 <img width="375" height="296" alt="image" src="https://github.com/user-attachments/assets/20283dbb-9f2b-4e71-92a6-ff9f77c54c7d" />
 </p>
 
-Retail price and sales volume had a moderate negative correlation (r = −0.382), indicating that higher prices were generally associated with lower sales volume. The relationship between retail price and customer demand is an important factor in determining the optimal retail price.
+Retail price and sales volume had a moderate negative correlation (r = −0.382), indicating that higher prices were generally associated with lower sales volume. This relationship is important in determining the optimal retail price. However, promotional activity may also explain differences in sales volume.
 
-However, promotional activity may also explain differences in sales volume. As noted earlier, average sales volume was approximately 34% higher during promotional periods. However, retail prices were also lower during these periods, making it difficult to determine whether higher sales were driven by promotional activity, lower prices, or a combination of both.
+*Table 2. Average Retail Price and Sales Volume by Promotional Status*
+<p align="center">
+<img width="326" height="75" alt="image" src="https://github.com/user-attachments/assets/b7a4cad1-e740-4629-9163-e19a67d71fd6" />
+</p>
+
+Average sales volume was approximately 34% higher during promotional periods. However, retail prices were also lower during these periods, making it difficult to determine whether higher sales were driven by promotional activity, lower prices, or a combination of both. These findings support including both retail price and promotional activity in the regression models.
 
 *Figure 2: Relationship Between Store and Season*
 <p align="center">
