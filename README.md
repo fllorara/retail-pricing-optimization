@@ -89,8 +89,24 @@ Since the linear model predicts sales volume directly, its Adjusted R² and BIC 
 ## III. Price & Profit Optimization
 
 ### Simulation Methodology & Assumptions
+Both M7 and M9 were carried forward into the profit simulation to evaluate whether differences in model specifications would lead to different pricing recommendations.
+
+The simulation was conducted under the following assumptions:
+- Retail prices range from $2.74 to $4.18 in $0.01 increments, reflecting the historical price range.
+- A standardized retail price is applied across all 15 stores for Week 105.
+- No promotional activity is planned for Week 105 (Deal = 0).
+- The wholesale cost remains constant at $2.57 per 64-ounce bottle.
+
+For each retail price, sales volume was predicted using both models and converted into bottles to estimate revenue and contribution profit. The retail price generating the highest predicted contribution profit was identified for each model.
 
 ### Comparison of Pricing Recommendations
+*Figure III.1. Predicted Contribution Profit by Retail Price and Model*
+<p align="center">
+<img width="1023" height="470" alt="image" src="https://github.com/user-attachments/assets/87231598-6748-40f7-bde0-1d9be014ddb0" />
+</p>
+
+Both models identified similar profit-maximizing retail prices, with M7 recommending $3.22 and M9 recommending $3.19. However, the profit curve for M7 follows a smooth pattern, while M9 shows noticeable increases in predicted profitability at prices ending in 9. This difference reflects the inclusion of psychological pricing in M9. Despite differences in model specifications, both models suggest that a retail price near $3.20 could maximize contribution profit. Hence, the consistency between the two recommendations provides additional support for lowering the retail price from its historical average of $3.60.
+
 
 ### Final Model Selection & Pricing Recommendation
 
