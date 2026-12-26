@@ -21,7 +21,7 @@ Before building models, it is important to understand historical sales patterns 
 
 *Table 1.1. Descriptive Statistics for Retail Price, Sales Volume, and Promotions*
 <p align="center">
-<img width="184" height="191" alt="image" src="https://github.com/user-attachments/assets/745ec440-1761-4cc6-b5fe-eb0951483f88" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/745ec440-1761-4cc6-b5fe-eb0951483f88" />
 </p>
 
 - Retail prices ranged from $2.74 to $4.18, with an average of $3.60
@@ -37,7 +37,7 @@ Retail price and sales volume had a moderate negative correlation (r = −0.382)
 
 *Table 1.2. Average Retail Price and Sales Volume by Promotional Status*
 <p align="center">
-<img width="326" height="75" alt="image" src="https://github.com/user-attachments/assets/b7a4cad1-e740-4629-9163-e19a67d71fd6" />
+<img width="250" height="100" alt="image" src="https://github.com/user-attachments/assets/b7a4cad1-e740-4629-9163-e19a67d71fd6" />
 </p>
 
 Average sales volume was approximately 34% higher during promotional periods. However, retail prices were also lower during these periods, making it difficult to determine whether higher sales were driven by promotional activity, lower prices, or a combination of both. These findings support including both retail price and promotional activity in the regression models.
@@ -76,7 +76,7 @@ Since the linear model predicts sales volume directly, its Adjusted R² and BIC 
 
 *Table 2.1. Model Comparison*
 <p align="center">
-<img width="459" height="191" alt="image" src="https://github.com/user-attachments/assets/d92965a5-0fee-4da8-8651-4302ece5b32d" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/d92965a5-0fee-4da8-8651-4302ece5b32d" />
 </p>
 
 - Regression Type: Why the linear model was not carried forward.
