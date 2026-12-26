@@ -109,9 +109,20 @@ Both models identified similar profit-maximizing retail prices, with M7 recommen
 
 
 ### Final Model Selection & Pricing Recommendation
+As identified, both M7 and M9 produced similar optimal retail prices of $3.22 and $3.19, respectively, suggesting that the pricing recommendation is relatively consistent across the two model specifications. Yet, M9 was selected as the final model because it accounts for the potential influence of prices ending in 9 on customer demand. This provides a more detailed representation of how customers may respond to different retail prices.
+
+Based on the simulation results, Mary's should implement a standardized retail price of $3.19 across all 15 stores for Week 105, assuming no promotional activity and a wholesale cost of $2.57 per bottle.
+
 
 ### Projected Financial Impact
+*Table III.II Projected Financial Impact of the Recommended Retail Price (M9)* 
+<p align="center">
+<img width="349" height="114" alt="image" src="https://github.com/user-attachments/assets/eb8891fd-1d67-43b8-9152-c25227f1216b" />
+</p>
 
+Compared with the historical average retail price of $3.60, the recommended price of $3.19 reduces contribution profit per bottle from $1.03 to $0.62. However, the projected increase in sales volume more than offsets the lower contribution per bottle, resulting in an estimated increase of $2,460 (29.5%) in weekly contribution profit across all 15 stores.
+
+These findings demonstrate that a higher profit margin per bottle does not necessarily translate into greater overall profitability.
 
 ## Business Recommendations & Considerations
 - Reassess the standardized retail price periodically to account for seasonal changes in customer demand. Mary's could also explore store-specific pricing in the future to determine whether it offers additional profit opportunities
