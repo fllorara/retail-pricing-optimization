@@ -2,7 +2,6 @@
 
 <img width="1658" height="500" alt="image" src="https://github.com/user-attachments/assets/2fb7d879-c670-4663-ac54-28f9c6466197" />
 
-
 ## Project Background
 The retail pricing and merchandising team at Mary's Supermarket is evaluating its pricing strategy for a branded orange juice product to better understand how retail price, promotional activity, seasonality, and store-level differences relate to customer demand. The goal is to develop a predictive demand model and identify a standardized retail price that maximizes contribution profit across all store locations.
 
@@ -20,7 +19,6 @@ Before building models, it is important to understand historical sales patterns 
 <p align="center">
 <img width="184" height="191" alt="image" src="https://github.com/user-attachments/assets/745ec440-1761-4cc6-b5fe-eb0951483f88" />
 </p>
-
 
 - Retail prices ranged from $2.74 to $4.18, with an average of $3.60
 - Weekly sales volume varied substantially across stores and weeks, with the maximum considerably higher than the median, suggesting a potential outlier
@@ -56,12 +54,65 @@ The original sales volume distribution is heavily right-skewed, with noticeable 
 
 ## Regression Modeling & Evaluation
 
+### Model Development & Specifications
 
+Based on the exploratory findings, multiple regression models were developed
+to estimate customer demand. Linear, semi-log, and log-log specifications
+were evaluated, with additional variables gradually introduced to account
+for promotional activity, seasonality, store-level differences,
+psychological pricing, and potential time trends.
+
+**Regression Types**
+
+| Regression Type | Dependent Variable | Price Variable | Interpretation |
+|---|---|---|---|
+| Linear | Sales Volume | Price | Absolute change in sales volume associated with a change in retail price |
+| Semi-Log | Log(Sales Volume) | Price | Percentage change in sales volume associated with an absolute change in retail price |
+| Log-Log | Log(Sales Volume) | Log(Price) | Percentage change in sales volume associated with a percentage change in retail price |
+
+**Variable Definitions**
+
+| Variable | Type | Description & Purpose |
+|---|---|---|
+| Quant | Continuous | Weekly sales volume in ounces (dependent variable) |
+| Price | Continuous | Retail price per bottle; captures price sensitivity |
+| Deal | Binary | Promotional activity (1 = Yes, 0 = No); accounts for historical promotional conditions |
+| Season | Categorical | Seasonal period (1–4); accounts for seasonal differences in demand |
+| store | Categorical | Store identifier; accounts for differences in demand across 15 locations |
+| End9 | Binary | Price ending in 9 (1 = Yes, 0 = No); examines potential psychological pricing effects |
+| Week | Discrete | Weekly observation period; captures potential trends in demand over time |
+
+*Table 3. Regression Model Specifications*
+
+| Model | Regression Type | Price | Deal | Season | Store | End9 | Week |
+|---|---|---|---|---|---|---|---|
+| M1 | Linear | ✓ | ✓ | — | — | — | — |
+| M2 | Log-Log | Log | ✓ | — | — | — | — |
+| M3 | Semi-Log | ✓ | ✓ | — | — | — | — |
+| M4 | Log-Log | Log | ✓ | ✓ | — | — | — |
+| M5 | Semi-Log | ✓ | ✓ | ✓ | — | — | — |
+| M6 | Log-Log | Log | ✓ | ✓ | ✓ | — | — |
+| M7 | Semi-Log | ✓ | ✓ | ✓ | ✓ | — | — |
+| M8 | Log-Log | Log | ✓ | ✓ | ✓ | ✓ | — |
+| M9 | Semi-Log | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| M10 | Semi-Log | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+*✓ = Variable included; Log = Log-transformed variable; — = Variable excluded.*
 
 ## Price & Profit Optimization
+
+### Simulation Methodology & Assumptions
+
+### Comparison of Pricing Recommendations
+
+### Final Model Selection & Pricing Recommendation
+
+### Projected Financial Impact
 
 ## Business Recommendations & Considerations
 - Reassess the standardized retail price periodically to account for seasonal changes in customer demand. Mary's could also explore store-specific pricing in the future to determine whether it offers additional profit opportunities
 - Evaluate promotions based on profitability rather than sales volume alone, as higher promotional sales may not necessarily offset lower contribution profit per bottle
 - Consider using prices ending in 9, as their positive association with customer demand may present an opportunity to improve profitability
 - Monitor actual sales volume, revenue, and contribution profit after implementing the recommended price to determine whether the expected profit improvement is achieved and refine future pricing decisions
+
+## Limitations & Future Analysis
