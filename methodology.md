@@ -1,5 +1,6 @@
+# Modeling Methodology
 
-### Model Development & Specifications
+## Model Development & Specifications
 
 Based on the exploratory findings, multiple regression models were developed
 to estimate customer demand. Linear, semi-log, and log-log specifications
@@ -43,3 +44,39 @@ psychological pricing, and potential time trends.
 | M10 | Semi-Log | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 *✓ = Variable included; Log = Log-transformed variable; — = Variable excluded.*
+
+### Regression Types
+
+### Variable Definitions
+
+### Regression Model Specifications
+
+## Model Evaluation
+
+### Training & Testing Methodology
+
+### Evaluation Metrics
+- Adjusted R²
+- BIC
+- RMSE
+- MAE
+
+### Smearing Adjustment
+
+## Regression Diagnostics
+
+### Residual Analysis
+
+### Model Assumptions
+
+## Price & Profit Optimization Methodology
+
+### Simulation Assumptions
+
+### Demand Prediction
+
+### Revenue Calculation
+
+### Contribution Profit Calculation
+
+### Optimal Price Selection
