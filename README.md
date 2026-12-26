@@ -37,7 +37,7 @@ Retail price and sales volume had a moderate negative correlation (r = −0.382)
 
 *Table 1.2. Average Retail Price and Sales Volume by Promotional Status*
 <p align="center">
-<img width="250" height="100" alt="image" src="https://github.com/user-attachments/assets/b7a4cad1-e740-4629-9163-e19a67d71fd6" />
+<img width="300" height="100" alt="image" src="https://github.com/user-attachments/assets/b7a4cad1-e740-4629-9163-e19a67d71fd6" />
 </p>
 
 Average sales volume was approximately 34% higher during promotional periods. However, retail prices were also lower during these periods, making it difficult to determine whether higher sales were driven by promotional activity, lower prices, or a combination of both. These findings support including both retail price and promotional activity in the regression models.
