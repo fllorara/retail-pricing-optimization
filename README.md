@@ -86,16 +86,7 @@ Since the linear model predicts sales volume directly, its Adjusted R² and BIC 
 - Time Trend: Whether adding Week improved predictions or introduced unnecessary complexity.
 - Model Shortlisting: Why M7 and M9 remained promising candidates.
 
-### Regression Types
-
-### Variable Definitions
-
-### Regression Model Specifications
-
-## Model Evaluation
-
-
-## Price & Profit Optimization
+## III. Price & Profit Optimization
 
 ### Simulation Methodology & Assumptions
 
@@ -104,6 +95,7 @@ Since the linear model predicts sales volume directly, its Adjusted R² and BIC 
 ### Final Model Selection & Pricing Recommendation
 
 ### Projected Financial Impact
+
 
 ## Business Recommendations & Considerations
 - Reassess the standardized retail price periodically to account for seasonal changes in customer demand. Mary's could also explore store-specific pricing in the future to determine whether it offers additional profit opportunities
