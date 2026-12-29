@@ -10,7 +10,7 @@ The analysis uses 1,560 store-week observations spanning 104 weeks of historical
 The findings can also help Mary's better understand its customers and make more informed pricing and promotional decisions in the future.
 
 ## Key Takeaways
-1. Recommended Retail Price: The model identified $3.19 as the profit-maximizing retail price across all 15 stores for Week 105, projecting sales of 17,427 bottles, $55,593 in revenue, and $10,805 in contribution profit
+1. <ins>Recommended Retail Price</ins>: The model identified $3.19 as the profit-maximizing retail price across all 15 stores for Week 105, projecting sales of 17,427 bottles, $55,593 in revenue, and $10,805 in contribution profit
 2. Projected Profit Improvement: Compared with the historical average retail price of $3.60, the recommended price is projected to increase weekly contribution profit by $2,460 (29.5%), as higher sales volume more than offsets the lower profit per bottle
 3. Customer Price Sensitivity: A $0.10 increase in retail price was associated with a 14.3% decrease in predicted sales volume, holding other factors constant. Prices ending in 9 were also associated with higher customer demand
 
