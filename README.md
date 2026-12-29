@@ -1,6 +1,6 @@
 # Retail Pricing Strategy: Demand Modeling & Profit Optimization
 
-<img width="1658" alt="image" src="https://github.com/user-attachments/assets/2fb7d879-c670-4663-ac54-28f9c6466197" />
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/2fb7d879-c670-4663-ac54-28f9c6466197" />
 
 ## Project Background
 The pricing and merchandising team at Mary's Supermarket is looking to improve the profitability of a branded orange juice product. The goal of this project is to help the team understand what drives customer demand and determine a retail price that maximizes contribution profit across all 15 store locations.
