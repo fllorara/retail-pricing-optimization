@@ -102,7 +102,7 @@ For each retail price, both models were used to predict sales volume and estimat
 ### III.II Comparison of Pricing Recommendations
 *Figure III.I. Predicted Contribution Profit by Retail Price and Model*
 <p align="center">
-<img width="1023" height="470" alt="image" src="https://github.com/user-attachments/assets/87231598-6748-40f7-bde0-1d9be014ddb0" />
+<img width="1190" height="490" alt="image" src="https://github.com/user-attachments/assets/ca728ac9-b690-4da5-8051-111455ed2932" />
 </p>
 
 Both models identified similar profit-maximizing retail prices, with M7 recommending $3.22 and M9 recommending $3.19. While the profit curve for M7 follows a smooth pattern, M9 predicts higher profitability at prices ending in 9, reflecting the potential influence of psychological pricing.
