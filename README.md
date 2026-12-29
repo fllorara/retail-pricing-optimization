@@ -16,7 +16,7 @@ The findings can also help Mary's better understand its customers and make more 
 
 **Supporting Documentation**
 - [Modeling Methodology](methodology.md) — Detailed model specifications, variable definitions, and statistical methodology
-- [Jupyter Notebook](pricing_optimization.ipynb) — Complete Python analysis, code, and outputs
+- [Python Notebook](Mary%27s_Retail_Pricing_%26_Profit_Optimization.ipynb) — Complete Python analysis, code, and outputs
 
 ## I. Exploratory Data Analysis
 Before developing a pricing strategy, it is important to understand historical sales patterns and the factors that may influence customer demand
@@ -129,13 +129,13 @@ While M7 provides a more conservative estimate of 12.9% profit growth, both mode
 The results highlight an important consideration for Mary's pricing strategy: a higher profit per bottle does not necessarily mean higher overall profitability. Customer response to price changes should also be considered when setting retail prices.
 
 ## IV. Business Recommendations & Considerations
-- **Monitor pricing performance:** Track actual sales volume, revenue, and contribution profit after implementing the recommended price to evaluate whether the expected profit improvement is achieved
-- **Reassess pricing periodically:** Review retail prices as customer demand changes throughout the year. Mary's could also explore store-specific pricing to identify additional profit opportunities
-- **Evaluate promotional profitability:** Assess promotions based on their impact on contribution profit rather than sales volume alone, as higher sales may not necessarily offset lower profit per bottle
-- **Test psychological pricing:** Explore the effectiveness of prices ending in 9 to determine whether they offer a consistent advantage in customer demand and profitability
+- **Monitor pricing performance:** Track actual sales volume, revenue, and contribution profit after implementing the recommended price to see whether the expected profit improvement is achieved
+- **Reassess pricing periodically:** Review retail prices as customer demand changes throughout the year to ensure the current pricing strategy remains profitable
+- **Evaluate promotional profitability:** Measure the success of promotions based on contribution profit rather than sales volume alone, as selling more bottles does not necessarily lead to higher profits
+- **Test psychological pricing:** Explore whether prices ending in 9 consistently improve customer demand and whether they could be beneficial to the retailer's overall pricing strategy
 
 ## V. Limitations & Future Analysis
-- **Historical sales data:** The models identify relationships between historical pricing and customer demand but cannot establish causality or guarantee future performance. A controlled pricing pilot could help validate the projected results before implementing the recommended price across all stores
-- **External market factors:** The analysis does not account for competitor pricing, substitute products, or changing market conditions, all of which may influence customer demand
-- **Standardized pricing:** The analysis focuses on identifying a single retail price across all 15 stores. Future analysis could explore whether store-specific or seasonal pricing strategies generate higher overall profitability
-- **Promotional strategy:** The recommended price assumes no promotional activity. Future analysis could evaluate different combinations of retail prices and promotions to identify additional profit opportunities
+- **Historical sales data:** The models are based on historical relationships and cannot guarantee future results. Testing the recommended price in a few stores before rolling it out across all locations could help validate the projected profit improvement
+- **External market factors:** The analysis does not account for competitor pricing, substitute products, or changing market conditions, which all could affect how customers respond to price changes
+- **Standardized pricing:** The analysis focuses on a single retail price across all 15 stores. Future analysis could explore whether adjusting prices by store or season creates additional profit opportunities
+- **Promotional strategy:** The recommended price assumes no promotional activity. Exploring different combinations of retail prices and promotions could help Mary's better understand when promotions are most profitable
