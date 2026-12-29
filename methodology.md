@@ -117,6 +117,4 @@ $$
 
 The profit-maximizing retail price was identified by selecting the candidate price that generated the highest predicted total contribution profit across all 15 store locations.
 
----
-
 [Return to Main Project Page](README.md) | [View Google Colab Notebook](INSERT_COLAB_LINK)
