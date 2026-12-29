@@ -36,7 +36,7 @@ Promotions occurred in approximately 70% of store-week observations. This makes 
 
 *Table I.II. Average Retail Price and Sales Volume by Promotional Status*
 <p align="center">
-<img width="300" height="100" alt="image" src="https://github.com/user-attachments/assets/b7a4cad1-e740-4629-9163-e19a67d71fd6" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8b594485-18e5-41e2-a36a-03e5b57a3cf3" />
 </p>
 
 Average sales volume was approximately 34% higher during promotional periods. However, retail prices were also lower during these periods, which makes it difficult to determine whether higher sales were driven by promotional activity, lower prices, or a combination of both. Therefore, both factors should be considered when estimating customer demand.
