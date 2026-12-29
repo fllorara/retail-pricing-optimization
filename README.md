@@ -48,7 +48,7 @@ Average sales volume was approximately 34% higher during promotional periods. Ho
 <img width="519" height="389" alt="image" src="https://github.com/user-attachments/assets/1207cdb8-cead-4418-a73a-aa323ec35cc7" />
 </p>
 
-Sales volume varied across store locations and seasons, with demand generally highest during Season 1. Some stores, such as Store 137, maintained relatively consistent sales throughout the year, while others experienced larger seasonal changes. These differences suggest that customer demand is not consistent across all stores or throughout the year. Therefore, accounting for these factors can help improve demand predictions and support more informed pricing decisions.
+Sales volume varied across store locations and seasons, with demand generally highest during Season 1. Some stores, such as Store 137, maintained relatively consistent sales throughout the year, while others experienced larger seasonal changes. Therefore, accounting for these factors can help improve demand predictions and support more informed pricing decisions.
 
 Overall, the exploratory findings highlight the importance of considering retail price, promotional activity, seasonality, and store-level differences when developing a demand model.
 
@@ -73,12 +73,13 @@ Adjusted R² and BIC were used to evaluate model fit and complexity, while RMSE 
 <p align="center">
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/d92965a5-0fee-4da8-8651-4302ece5b32d" />
 </p>
+<sub><i>Note: Adjusted R² and BIC are not directly comparable between the linear and log-transformed models. For this reason, RMSE and MAE were the main metrics used to compare predictive accuracy.</i></sub>
 
 Key Findings: 
 - Semi-log models generally performed better than their log-log counterparts
 - Accounting for store-level differences improved predictive accuracy, highlighting the importance of understanding demand across different locations
-- Including prices ending in 9 improved model fit but provided limited additional predictive value
-- Adding a time trend improved model fit but resulted in larger prediction errors, suggesting that historical sales trends may not carry forward consistently
+- Including prices ending in 9 improved model fit but did not improve predictive accuracy over M7
+- Adding a time trend improved model fit but resulted in larger prediction errors, suggesting that the additional variable did not improve the models' ability to predict future sales
 
 Although M11 provided the best model fit, M7 achieved the lowest prediction errors on the testing set. This highlights the importance of evaluating how well a model predicts future sales rather than how closely it fits historical data.
 
@@ -108,13 +109,13 @@ Both models identified similar profit-maximizing retail prices, with M7 recommen
 Despite these differences, both models suggest that lowering the retail price from its historical average of $3.60 to around $3.20 could improve overall profitability. The consistency between the two models provides additional support for a lower pricing strategy.
 
 
-### Final Model Selection & Pricing Recommendation
+### III.III Final Model Selection & Pricing Recommendation
 M9 was selected as the final model because it offers comparable predictive accuracy to M7 while accounting for the potential influence of prices ending in 9. This is particularly relevant to Mary's, as price endings are another factor the pricing team can consider when setting retail prices.
 
 Based on the optimization results, Mary's should consider implementing a standardized retail price of $3.19 across all 15 stores for Week 105, assuming no promotional activity and a wholesale cost of $2.57 per bottle.
 
-### Projected Financial Impact
-*Table III.II Projected Financial Impact of the Recommended Retail Price (M9)* 
+### III.IV Projected Financial Impact
+*Table III.IV Projected Financial Impact of the Recommended Retail Price (M9)* 
 <p align="center">
 <img width="349" height="114" alt="image" src="https://github.com/user-attachments/assets/eb8891fd-1d67-43b8-9152-c25227f1216b" />
 </p>
@@ -125,14 +126,14 @@ While M7 provides a more conservative estimate of 12.9% profit growth, both mode
 
 The results highlight an important consideration for Mary's pricing strategy: a higher profit per bottle does not necessarily mean higher overall profitability. Customer response to price changes should also be considered when setting retail prices.
 
-## Business Recommendations & Considerations
+## IV. Business Recommendations & Considerations
 - <ins>Monitor pricing performance</ins>: Track actual sales volume, revenue, and contribution profit after implementing the recommended price to evaluate whether the expected profit improvement is achieved
 - <ins>Reassess pricing periodically</ins>: Review retail prices as customer demand changes throughout the year. Mary's could also explore store-specific pricing to identify additional profit opportunities
 - <ins>Evaluate promotional profitability</ins>: Assess promotions based on their impact on contribution profit rather than sales volume alone, as higher sales may not necessarily offset lower profit per bottle
 - <ins>Test psychological pricing</ins>: Explore the effectiveness of prices ending in 9 to determine whether they offer a consistent advantage in customer demand and profitability.
 
-## Limitations & Future Analysis
-- <ins>Historical sales data</ins>: The models rely on historical relationships between pricing and customer demand, which may not fully reflect future customer behavior. A pricing pilot could help validate the projected results
+## V. Limitations & Future Analysis
+- <ins>Historical sales data</ins>: The models identify relationships between historical pricing and customer demand but cannot establish causality or guarantee future performance. A controlled pricing pilot could help validate the projected results before implementing the recommended price across all stores
 - <ins>External market factors</ins>: The analysis does not account for competitor pricing, substitute products, or changing market conditions, all of which may influence customer demand
 - <ins>Standardized pricing</ins>: The analysis focuses on identifying a single retail price across all 15 stores. Future analysis could explore whether store-specific or seasonal pricing strategies generate higher overall profitability
 - <ins>Promotional strategy</ins>: The recommended price assumes no promotional activity. Future analysis could evaluate different combinations of retail prices and promotions to identify additional profit opportunities
