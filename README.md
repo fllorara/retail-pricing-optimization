@@ -75,7 +75,8 @@ Adjusted R² and BIC were used to evaluate model fit and complexity, while RMSE 
 </p>
 <sub><i>Note: Adjusted R² and BIC are not directly comparable between the linear and log-transformed models. For this reason, RMSE and MAE were the main metrics used to compare predictive accuracy.</i></sub>
 
-Key Findings: 
+
+#### Key Findings: 
 - Semi-log models generally performed better than their log-log counterparts
 - Accounting for store-level differences improved predictive accuracy, highlighting the importance of understanding demand across different locations
 - Including prices ending in 9 improved model fit but did not improve predictive accuracy over M7
