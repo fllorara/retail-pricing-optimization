@@ -1,5 +1,14 @@
 # Modeling Methodology
 
+
+*Figure I.III. Original and Log-Transformed Sales Volume Distributions*
+<p align="center">
+<img width="567" height="447" alt="image" src="https://github.com/user-attachments/assets/274b9e5b-d268-4b0d-bb06-603ebb7822aa" />
+</p>
+
+The original sales volume distribution is heavily right-skewed, with noticeable deviations from normality in the Q-Q plot. Applying a logarithmic transformation reduces skewness and produces a more symmetric distribution. This is also reflected in the Q-Q plot, where the observations align more closely with the reference line. These findings support exploring semi-log and log-log regression models.
+
+
 ## Model Development & Specifications
 
 Based on the exploratory findings, multiple regression models were developed
