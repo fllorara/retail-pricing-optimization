@@ -53,62 +53,65 @@ Sales volume varied across store locations and seasons, with demand generally hi
 Overall, the exploratory findings highlight the importance of considering retail price, promotional activity, seasonality, and store-level differences when developing a demand model.
 
 ## II. Regression Modeling & Evaluation
+### II.I Model Development & Specifications
+Based on the exploratory findings, 11 regression models were developed to predict weekly sales volume under different pricing conditions. Linear, semi-log, and log-log models were explored to determine which approach best captures the relationship between retail price and customer demand.
 
-### Model Development & Specifications
-Based on the exploratory findings, ten regression models were developed to estimate customer demand. The initial models focused on the relationship between retail price, promotional activity, and sales volume, using linear, semi-log, and log-log specifications.
+The initial models focused on retail price and promotional activity. Additional variables were gradually introduced to evaluate whether accounting for other factors could improve demand predictions:
+- Seasonality: Changes in demand throughout the year
+- Store Locations: Differences in baseline demand across the 15 stores
+- Psychological Pricing: Whether prices ending in 9 are associated with higher sales volume
+- Time Trend: Changes in customer demand over time
 
-Additional variables were gradually introduced to evaluate whether accounting for other factors could improve model performance:
-- Seasonality: Accounts for differences in customer demand across seasonal periods
-- Store Locations: Captures differences in baseline demand across the 15 stores
-- Psychological Pricing: Examines whether prices ending in 9 are associated with higher customer demand
-- Time Trend: Evaluates whether customer demand changes over time
+### II.II Model Performance Comparison
+To evaluate how well the models predict future sales, the historical data was split chronologically:
+- Training Set (75%): Weeks 1–78
+- Testing Set (25%): Weeks 79–104
 
-Detailed variable definitions and regression specifications are available in the [Modeling Methodology](methodology.md).
-
-### Model Performance Comparison
-The data was split chronologically, with Weeks 1–78 used for model training (75%) and Weeks 79–104 used for testing (25%) to assess the models' ability to predict future sales volume.
-Adjusted R² and BIC were used to evaluate model fit and complexity, while RMSE and MAE were used to evaluate predictive accuracy on the original sales volume scale.
-Since the linear model predicts sales volume directly, its Adjusted R² and BIC cannot be directly compared with those of the semi-log and log-log models. Therefore, RMSE and MAE were the primary metrics used to compare predictive performance across all model specifications.
+Adjusted R² and BIC were used to evaluate model fit and complexity, while RMSE and MAE were used to evaluate predictive accuracy. Since the goal is to support future pricing decisions, there was a greater emphasis on how accurately each model predicted sales volume in the testing set.
 
 *Table II.I. Model Comparison*
 <p align="center">
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/d92965a5-0fee-4da8-8651-4302ece5b32d" />
 </p>
 
-- Regression Type: Why the linear model was not carried forward.
-- Seasonality: Whether seasonal controls improved predictions.
-- Store-Level Differences: Whether accounting for store locations improved predictions.
-- Psychological Pricing: Whether prices ending in 9 provided additional predictive value.
-- Time Trend: Whether adding Week improved predictions or introduced unnecessary complexity.
-- Model Shortlisting: Why M7 and M9 remained promising candidates.
+Key Findings: 
+- Semi-log models generally performed better than their log-log counterparts
+- Accounting for store-level differences improved predictive accuracy, highlighting the importance of understanding demand across different locations
+- Including prices ending in 9 improved model fit but provided limited additional predictive value
+- Adding a time trend improved model fit but resulted in larger prediction errors, suggesting that historical sales trends may not carry forward consistently
+
+Although M11 provided the best model fit, M7 achieved the lowest prediction errors on the testing set. This highlights the importance of evaluating how well a model predicts future sales rather than how closely it fits historical data.
+
+### II.III Model Selection for Pricing Optimization
+M7 and M9 were selected for further analysis based on their similar predictive performance. Both models account for retail price, promotional activity, seasonality, and store-level differences, while M9 also considers the potential influence of prices ending in 9.
+
+Both models were carried forward into the pricing optimization to determine whether accounting for psychological pricing would lead to a different pricing recommendation.
 
 ## III. Price & Profit Optimization
+### III.I Pricing Optimization & Assumptions
+To identify the most profitable retail price for Week 105, a range of pricing scenarios was evaluated using both M7 and M9 under the following assumptions:
+- Price Range: $2.74 to $4.18 in $0.01 increments, reflecting historical retail prices
+- Pricing Strategy: A standardized retail price across all 15 stores
+- Promotional Activity: No promotions planned for Week 105
+- Wholesale Cost: $2.57 per 64-ounce bottle
 
-### Simulation Methodology & Assumptions
-Both M7 and M9 were carried forward into the profit simulation to evaluate whether differences in model specifications would lead to different pricing recommendations.
+For each retail price, both models were used to predict sales volume and estimate total revenue and contribution profit across all 15 stores. The price generating the highest predicted contribution profit was then identified for each model.
 
-The simulation was conducted under the following assumptions:
-- Retail prices range from $2.74 to $4.18 in $0.01 increments, reflecting the historical price range.
-- A standardized retail price is applied across all 15 stores for Week 105.
-- No promotional activity is planned for Week 105 (Deal = 0).
-- The wholesale cost remains constant at $2.57 per 64-ounce bottle.
-
-For each retail price, sales volume was predicted using both models and converted into bottles to estimate revenue and contribution profit. The retail price generating the highest predicted contribution profit was identified for each model.
-
-### Comparison of Pricing Recommendations
-*Figure III.1. Predicted Contribution Profit by Retail Price and Model*
+### III.II Comparison of Pricing Recommendations
+*Figure III.I. Predicted Contribution Profit by Retail Price and Model*
 <p align="center">
 <img width="1023" height="470" alt="image" src="https://github.com/user-attachments/assets/87231598-6748-40f7-bde0-1d9be014ddb0" />
 </p>
 
-Both models identified similar profit-maximizing retail prices, with M7 recommending $3.22 and M9 recommending $3.19. However, the profit curve for M7 follows a smooth pattern, while M9 shows noticeable increases in predicted profitability at prices ending in 9. This difference reflects the inclusion of psychological pricing in M9. Despite differences in model specifications, both models suggest that a retail price near $3.20 could maximize contribution profit. Hence, the consistency between the two recommendations provides additional support for lowering the retail price from its historical average of $3.60.
+Both models identified similar profit-maximizing retail prices, with M7 recommending $3.22 and M9 recommending $3.19. While the profit curve for M7 follows a smooth pattern, M9 predicts higher profitability at prices ending in 9, reflecting the potential influence of psychological pricing.
+
+Despite these differences, both models suggest that lowering the retail price from its historical average of $3.60 to around $3.20 could improve overall profitability. The consistency between the two models provides additional support for a lower pricing strategy.
 
 
 ### Final Model Selection & Pricing Recommendation
-As identified, both M7 and M9 produced similar optimal retail prices of $3.22 and $3.19, respectively, suggesting that the pricing recommendation is relatively consistent across the two model specifications. Yet, M9 was selected as the final model because it accounts for the potential influence of prices ending in 9 on customer demand. This provides a more detailed representation of how customers may respond to different retail prices.
+M9 was selected as the final model because it offers comparable predictive accuracy to M7 while accounting for the potential influence of prices ending in 9. This is particularly relevant to Mary's, as price endings are another factor the pricing team can consider when setting retail prices.
 
-Based on the simulation results, Mary's should implement a standardized retail price of $3.19 across all 15 stores for Week 105, assuming no promotional activity and a wholesale cost of $2.57 per bottle.
-
+Based on the optimization results, Mary's should consider implementing a standardized retail price of $3.19 across all 15 stores for Week 105, assuming no promotional activity and a wholesale cost of $2.57 per bottle.
 
 ### Projected Financial Impact
 *Table III.II Projected Financial Impact of the Recommended Retail Price (M9)* 
@@ -116,14 +119,20 @@ Based on the simulation results, Mary's should implement a standardized retail p
 <img width="349" height="114" alt="image" src="https://github.com/user-attachments/assets/eb8891fd-1d67-43b8-9152-c25227f1216b" />
 </p>
 
-Compared with the historical average retail price of $3.60, the recommended price of $3.19 reduces contribution profit per bottle from $1.03 to $0.62. However, the projected increase in sales volume more than offsets the lower contribution per bottle, resulting in an estimated increase of $2,460 (29.5%) in weekly contribution profit across all 15 stores.
+By lowering the retail price from $3.60 to $3.19 reduces contribution profit per bottle from $1.03 to $0.62. However, the projected increase in sales volume more than offsets this reduction, bringing estimated weekly contribution profit to $10,805 across all 15 stores, which is an increase of $2,460 (29.5%).
 
-These findings demonstrate that a higher profit margin per bottle does not necessarily translate into greater overall profitability.
+While M7 provides a more conservative estimate of 12.9% profit growth, both models predict higher profitability at the recommended price. This provides additional support for lowering the retail price, even without accounting for the potential benefits of psychological pricing.
+
+The results highlight an important consideration for Mary's pricing strategy: a higher profit per bottle does not necessarily mean higher overall profitability. Customer response to price changes should also be considered when setting retail prices.
 
 ## Business Recommendations & Considerations
-- Reassess the standardized retail price periodically to account for seasonal changes in customer demand. Mary's could also explore store-specific pricing in the future to determine whether it offers additional profit opportunities
-- Evaluate promotions based on profitability rather than sales volume alone, as higher promotional sales may not necessarily offset lower contribution profit per bottle
-- Consider using prices ending in 9, as their positive association with customer demand may present an opportunity to improve profitability
-- Monitor actual sales volume, revenue, and contribution profit after implementing the recommended price to determine whether the expected profit improvement is achieved and refine future pricing decisions
+- Monitor pricing performance: Track actual sales volume, revenue, and contribution profit after implementing the recommended price to evaluate whether the expected profit improvement is achieved
+- Reassess pricing periodically: Review retail prices as customer demand changes throughout the year. Mary's could also explore store-specific pricing to identify additional profit opportunities
+- Evaluate promotional profitability: Assess promotions based on their impact on contribution profit rather than sales volume alone, as higher sales may not necessarily offset lower profit per bottle
+- Test psychological pricing: Explore the effectiveness of prices ending in 9 to determine whether they offer a consistent advantage in customer demand and profitability.
 
 ## Limitations & Future Analysis
+- Historical sales data: The models rely on historical relationships between pricing and customer demand, which may not fully reflect future customer behavior. A pricing pilot could help validate the projected results
+- External market factors: The analysis does not account for competitor pricing, substitute products, or changing market conditions, all of which may influence customer demand
+- Standardized pricing: The analysis focuses on identifying a single retail price across all 15 stores. Future analysis could explore whether store-specific or seasonal pricing strategies generate higher overall profitability
+- Promotional strategy: The recommended price assumes no promotional activity. Future analysis could evaluate different combinations of retail prices and promotions to identify additional profit opportunities
