@@ -71,7 +71,7 @@ Adjusted R² and BIC were used to evaluate model fit and complexity, while RMSE 
 
 *Table II.I. Model Comparison*
 <p align="center">
-<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/d92965a5-0fee-4da8-8651-4302ece5b32d" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/d92965a5-0fee-4da8-8651-4302ece5b32d" />
 </p>
 <sub><i><b>Note:</b> Adjusted R² and BIC are not directly comparable between the linear and log-transformed models. For this reason, RMSE and MAE were the main metrics used to compare predictive accuracy.</i></sub>
 </p>
