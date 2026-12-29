@@ -29,7 +29,7 @@ Historical retail prices ranged from $2.74 to $4.18, with an average of $3.60.
 <img width="375" height="296" alt="image" src="https://github.com/user-attachments/assets/20283dbb-9f2b-4e71-92a6-ff9f77c54c7d" />
 </p>
 
-Retail price and sales volume had a moderate negative correlation (r = −0.382), indicating that higher prices were generally associated with lower sales volume. The figure displays log-transformed sales volume to better visualize this relationship. This suggests that customers are sensitive to price changes and that lowering the retail price could increase sales. However, whether this would improve overall profitability depends on whether the additional sales outweigh the lower profit per bottle. 
+Retail price and sales volume had a moderate negative correlation (r = −0.382), with higher prices generally associated with lower sales volume. This relationship is illustrated in the figure using log-transformed sales volume for better visualization. While the findings suggest that lowering the retail price could increase sales, the impact on overall profitability depends on whether the additional sales outweigh the lower profit per bottle.
 
 ### I.II Promotional Activity
 Promotions occurred in approximately 70% of store-week observations. This makes promotional activity an important consideration when evaluating customer demand.
@@ -121,6 +121,7 @@ Based on the optimization results, Mary's should consider implementing a standar
 <img width="349" height="114" alt="image" src="https://github.com/user-attachments/assets/eb8891fd-1d67-43b8-9152-c25227f1216b" />
 </p>
 <sub><i><b>Note:</b> Both pricing scenarios reflect predicted Week 105 performance under the same business conditions, rather than actual historical financial results.</i></sub>
+
 
 By lowering the retail price from $3.60 to $3.19 reduces contribution profit per bottle from $1.03 to $0.62. However, the projected increase in sales volume more than offsets this reduction, bringing estimated weekly contribution profit to $10,805 across all 15 stores, which is an increase of $2,460 (29.5%).
 
