@@ -3,58 +3,54 @@
 <img width="1658" height="500" alt="image" src="https://github.com/user-attachments/assets/2fb7d879-c670-4663-ac54-28f9c6466197" />
 
 ## Project Background
-The retail pricing and merchandising team at Mary's Supermarket is evaluating its pricing strategy for a branded orange juice product to better understand how retail price, promotional activity, seasonality, and store-level differences relate to customer demand. The goal is to develop a predictive demand model and identify a standardized retail price that maximizes contribution profit across all store locations.
+The pricing and merchandising team at Mary's Supermarket is looking to improve the profitability of a branded orange juice product. The goal of this project is to help the team understand what drives customer demand and determine a retail price that maximizes contribution profit across all 15 store locations.
 
-The analysis uses 1,560 store-week observations across 15 supermarket locations, spanning 104 weeks of historical sales data. The data includes weekly sales volume, retail prices, promotional activity, store identifiers, and time-related variables. Regression modeling and profit simulation are used to evaluate alternative pricing scenarios and determine the optimal retail price for Week 105.
+The analysis uses 1,560 store-week observations spanning 104 weeks of historical sales data. Regression models are used to understand how pricing, promotions, seasonality, and store-level differences relate to sales volume. These models are then used to compare different pricing scenarios and recommend a retail price for Week 105.
+
+The findings can also help Mary's better understand its customers and make more informed pricing and promotional decisions in the future.
 
 ## Key Takeaways
-1. A $0.10 increase in retail price was associated with a 14.3% decrease in predicted sales volume, holding other factors constant. Prices ending in 9 were also associated with higher customer demand
-2. The model identified $3.19 as the profit-maximizing retail price across all 15 stores for Week 105, projecting sales of 17,427 bottles, $55,593 in revenue, and $10,805 in contribution profit
-3. Compared with the historical average retail price of $3.60, the recommended price is projected to increase weekly contribution profit by $2,460 (29.5%), as higher sales volume more than offsets the lower contribution profit per bottle
+1. Recommended Retail Price: The model identified $3.19 as the profit-maximizing retail price across all 15 stores for Week 105, projecting sales of 17,427 bottles, $55,593 in revenue, and $10,805 in contribution profit
+2. Projected Profit Improvement: Compared with the historical average retail price of $3.60, the recommended price is projected to increase weekly contribution profit by $2,460 (29.5%), as higher sales volume more than offsets the lower profit per bottle
+3. Customer Price Sensitivity: A $0.10 increase in retail price was associated with a 14.3% decrease in predicted sales volume, holding other factors constant. Prices ending in 9 were also associated with higher customer demand
 
 **Supporting Documentation**
 - [Modeling Methodology](methodology.md) — Detailed model specifications, variable definitions, and statistical methodology
 - [Jupyter Notebook](pricing_optimization.ipynb) — Complete Python analysis, code, and outputs
 
 ## I. Exploratory Data Analysis
-Before building models, it is important to understand historical sales patterns and the factors associated with customer demand to identify a profitable pricing strategy for Mary's.
+Before developing a pricing strategy, it is important to understand historical sales patterns and the factors that may influence customer demand
 
-*Table I.I. Descriptive Statistics for Retail Price, Sales Volume, and Promotions*
-<p align="center">
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/745ec440-1761-4cc6-b5fe-eb0951483f88" />
-</p>
-
-- Retail prices ranged from $2.74 to $4.18, with an average of $3.60
-- Weekly sales volume varied substantially across stores and weeks, with the maximum considerably higher than the median, suggesting a potential outlier
-- Promotional activity occurred in approximately 70% of store-week observations, highlighting the importance of accounting for promotions when modeling customer demand
+### I.I Pricing and Customer Demand
+Historical retail prices ranged from $2.74 to $4.18, with an average of $3.60.
 
 *Figure I.I: Relationship Between Retail Price and Sales Volume*
 <p align="center">
 <img width="375" height="296" alt="image" src="https://github.com/user-attachments/assets/20283dbb-9f2b-4e71-92a6-ff9f77c54c7d" />
 </p>
 
-Retail price and sales volume had a moderate negative correlation (r = −0.382), indicating that higher prices were generally associated with lower sales volume. This relationship is important in determining the optimal retail price. However, promotional activity may also explain differences in sales volume.
+Retail price and sales volume had a moderate negative correlation (r = −0.382), indicating that higher prices were generally associated with lower sales volume. This suggests that customers are sensitive to price changes and that lowering the retail price could increase sales. However, whether this would improve overall profitability depends on whether the additional sales outweigh the lower profit per bottle. 
+
+### I.II Promotional Activity
+Promotions occurred in approximately 70% of store-week observations. This makes promotional activity an important consideration when evaluating customer demand.
 
 *Table I.II. Average Retail Price and Sales Volume by Promotional Status*
 <p align="center">
 <img width="300" height="100" alt="image" src="https://github.com/user-attachments/assets/b7a4cad1-e740-4629-9163-e19a67d71fd6" />
 </p>
 
-Average sales volume was approximately 34% higher during promotional periods. However, retail prices were also lower during these periods, making it difficult to determine whether higher sales were driven by promotional activity, lower prices, or a combination of both. These findings support including both retail price and promotional activity in the regression models.
+Average sales volume was approximately 34% higher during promotional periods. However, retail prices were also lower during these periods, which makes it difficult to determine whether higher sales were driven by promotional activity, lower prices, or a combination of both. Therefore, both factors should be considered when estimating customer demand.
 
-*Figure I.II: Relationship Between Store and Season*
+### I.III Seasonality and Store-Level Differences
+
+*Figure I.II: Average Weekly Sales Volume by Store and Season*
 <p align="center">
 <img width="519" height="389" alt="image" src="https://github.com/user-attachments/assets/1207cdb8-cead-4418-a73a-aa323ec35cc7" />
 </p>
 
-Beyond pricing and promotions, sales patterns also varied across store locations and seasons. The average weekly sales volume was generally highest in Season 1 across many stores, while sales in Seasons 2–4 were relatively consistent. Additioanlly, some stores, such as Store 137, maintained comparatively stable sales across all four seasons, whereas others experienced larger seasonal differences. These observations highlight the importance of accounting for both store level and seasonal differences when modeling customer demand.
+Sales volume varied across store locations and seasons, with demand generally highest during Season 1. Some stores, such as Store 137, maintained relatively consistent sales throughout the year, while others experienced larger seasonal changes. These differences suggest that customer demand is not consistent across all stores or throughout the year. Therefore, accounting for these factors can help improve demand predictions and support more informed pricing decisions.
 
-*Figure I.III. Original and Log-Transformed Sales Volume Distributions*
-<p align="center">
-<img width="567" height="447" alt="image" src="https://github.com/user-attachments/assets/274b9e5b-d268-4b0d-bb06-603ebb7822aa" />
-</p>
-
-The original sales volume distribution is heavily right-skewed, with noticeable deviations from normality in the Q-Q plot. Applying a logarithmic transformation reduces skewness and produces a more symmetric distribution. This is also reflected in the Q-Q plot, where the observations align more closely with the reference line. These findings support exploring semi-log and log-log regression models.
+Overall, the exploratory findings highlight the importance of considering retail price, promotional activity, seasonality, and store-level differences when developing a demand model.
 
 ## II. Regression Modeling & Evaluation
 
