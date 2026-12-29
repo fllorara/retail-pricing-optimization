@@ -1,6 +1,16 @@
 # Modeling Methodology
 
 
+*Table I.I. Descriptive Statistics for Retail Price, Sales Volume, and Promotions*
+<p align="center">
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/745ec440-1761-4cc6-b5fe-eb0951483f88" />
+</p>
+
+- Retail prices ranged from $2.74 to $4.18, with an average of $3.60
+- Weekly sales volume varied substantially across stores and weeks, with the maximum considerably higher than the median, suggesting a potential outlier
+- Promotional activity occurred in approximately 70% of store-week observations, highlighting the importance of accounting for promotions when modeling customer demand
+
+
 *Figure I.III. Original and Log-Transformed Sales Volume Distributions*
 <p align="center">
 <img width="567" height="447" alt="image" src="https://github.com/user-attachments/assets/274b9e5b-d268-4b0d-bb06-603ebb7822aa" />
