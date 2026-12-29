@@ -42,7 +42,6 @@ Promotions occurred in approximately 70% of store-week observations. This makes 
 Average sales volume was approximately 34% higher during promotional periods. However, retail prices were also lower during these periods, which makes it difficult to determine whether higher sales were driven by promotional activity, lower prices, or a combination of both. Therefore, both factors should be considered when estimating customer demand.
 
 ### I.III Seasonality and Store-Level Differences
-
 *Figure I.II: Average Weekly Sales Volume by Store and Season*
 <p align="center">
 <img width="519" height="389" alt="image" src="https://github.com/user-attachments/assets/1207cdb8-cead-4418-a73a-aa323ec35cc7" />
@@ -133,7 +132,7 @@ The results highlight an important consideration for Mary's pricing strategy: a 
 - **Monitor pricing performance:** Track actual sales volume, revenue, and contribution profit after implementing the recommended price to evaluate whether the expected profit improvement is achieved
 - **Reassess pricing periodically:** Review retail prices as customer demand changes throughout the year. Mary's could also explore store-specific pricing to identify additional profit opportunities
 - **Evaluate promotional profitability:** Assess promotions based on their impact on contribution profit rather than sales volume alone, as higher sales may not necessarily offset lower profit per bottle
-- **Test psychological pricing:** Explore the effectiveness of prices ending in 9 to determine whether they offer a consistent advantage in customer demand and profitability.
+- **Test psychological pricing:** Explore the effectiveness of prices ending in 9 to determine whether they offer a consistent advantage in customer demand and profitability
 
 ## V. Limitations & Future Analysis
 - **Historical sales data:** The models identify relationships between historical pricing and customer demand but cannot establish causality or guarantee future performance. A controlled pricing pilot could help validate the projected results before implementing the recommended price across all stores
