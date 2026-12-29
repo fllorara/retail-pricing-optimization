@@ -74,7 +74,7 @@ Adjusted R² and BIC were used to evaluate model fit and complexity, while RMSE 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/d92965a5-0fee-4da8-8651-4302ece5b32d" />
 </p>
 <sub><i><b>Note:</b> Adjusted R² and BIC are not directly comparable between the linear and log-transformed models. For this reason, RMSE and MAE were the main metrics used to compare predictive accuracy.</i></sub>
-
+</p>
 
 #### Key Findings: 
 - Semi-log models generally performed better than their log-log counterparts
@@ -118,7 +118,7 @@ Based on the optimization results, Mary's should consider implementing a standar
 ### III.IV Projected Financial Impact
 *Table III.IV Projected Financial Impact of the Recommended Retail Price (M9)* 
 <p align="center">
-<img width="349" height="114" alt="image" src="https://github.com/user-attachments/assets/eb8891fd-1d67-43b8-9152-c25227f1216b" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/eb8891fd-1d67-43b8-9152-c25227f1216b" />
 </p>
 <sub><i><b>Note:</b> Both pricing scenarios reflect predicted Week 105 performance under the same business conditions, rather than actual historical financial results.</i></sub>
 </p>
