@@ -10,9 +10,9 @@ The analysis uses 1,560 store-week observations spanning 104 weeks of historical
 The findings can also help Mary's better understand its customers and make more informed pricing and promotional decisions in the future.
 
 ## Key Takeaways
-1. **Recommended retail price:** The model identified **$3.19** as the profit-maximizing retail price across all 15 stores for Week 105, projecting sales of 17,427 bottles, $55,593 in revenue, and **10,805** in contribution profit
+1. **Recommended retail price:** The model identified **$3.19** as the profit-maximizing retail price across all 15 stores for Week 105, projecting sales of 17,427 bottles, $55,593 in revenue, and **$10,805** in contribution profit
 2. **Projected profit improvement:** Compared with the historical average retail price of $3.60, the recommended price is projected to increase weekly contribution profit by **$2,460 (29.5%)**, as higher sales volume more than offsets the lower profit per bottle
-3. **Customer price sensitivity:** A $0.10 increase in retail price was associated with a **14.3%** decrease in predicted sales volume*, holding other factors constant. Prices ending in 9 were also associated with higher customer demand
+3. **Customer price sensitivity:** A $0.10 increase in retail price was associated with a **14.3%** decrease in predicted sales volume, holding other factors constant. Prices ending in 9 were also associated with higher customer demand
 
 **Supporting Documentation**
 - [Modeling Methodology](methodology.md) — Detailed model specifications, variable definitions, and statistical methodology
@@ -34,7 +34,7 @@ Retail price and sales volume had a moderate negative correlation (r = −0.382)
 ### I.II Promotional Activity
 Promotions occurred in approximately 70% of store-week observations. This makes promotional activity an important consideration when evaluating customer demand.
 
-*Table I.II. Average Retail Price and Sales Volume by Promotional Status*
+*Table I.I. Average Retail Price and Sales Volume by Promotional Status*
 <p align="center">
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/8b594485-18e5-41e2-a36a-03e5b57a3cf3" />
 </p>
@@ -82,7 +82,7 @@ Adjusted R² and BIC were used to evaluate model fit and complexity, while RMSE 
 - Including prices ending in 9 improved model fit but did not improve predictive accuracy over M7
 - Adding a time trend improved model fit but resulted in larger prediction errors, suggesting that the additional variable did not improve the models' ability to predict future sales
 
-Although M11 provided the best model fit, M7 achieved the lowest prediction errors on the testing set. This highlights the importance of evaluating how well a model predicts future sales rather than how closely it fits historical data.
+Although M11 provided the best fit among the log-transformed models, M7 achieved the lowest prediction errors on the testing set. This highlights the importance of evaluating how well a model predicts future sales rather than how closely it fits historical data.
 
 ### II.III Model Selection for Pricing Optimization
 M7 and M9 were selected for further analysis based on their similar predictive performance. Both models account for retail price, promotional activity, seasonality, and store-level differences, while M9 also considers the potential influence of prices ending in 9.
