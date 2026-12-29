@@ -122,7 +122,7 @@ Based on the optimization results, Mary's should consider implementing a standar
 <sub><i><b>Note:</b> Both pricing scenarios reflect predicted Week 105 performance under the same business conditions, rather than actual historical financial results.</i></sub>
 </p>
 
-By lowering the retail price from $3.60 to $3.19 reduces contribution profit per bottle from $1.03 to $0.62. However, the projected increase in sales volume more than offsets this reduction, bringing estimated weekly contribution profit to $10,805 across all 15 stores, which is an increase of $2,460 (29.5%).
+The recommended price reduction from $3.60 to $3.19 lowers contribution profit per bottle from $1.03 to $0.62. However, the projected increase in sales volume more than offsets this reduction, bringing estimated weekly contribution profit to $10,805 across all 15 stores, an increase of $2,460 (29.5%).
 
 While M7 provides a more conservative estimate of 12.9% profit growth, both models predict higher profitability at the recommended price. This provides additional support for lowering the retail price, even without accounting for the potential benefits of psychological pricing.
 
