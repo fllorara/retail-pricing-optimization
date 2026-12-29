@@ -16,7 +16,7 @@ The findings can also help Mary's better understand its customers and make more 
 
 **Supporting Documentation**
 - [Modeling Methodology](methodology.md) — Detailed model specifications, variable definitions, and statistical methodology
-- [Python Notebook](Mary%27s_Retail_Pricing_%26_Profit_Optimization.ipynb) — Complete Python analysis, code, and outputs
+- [Python Notebook](pricing_analysis.ipynb) — Complete Python analysis, code, and outputs
 
 ## I. Exploratory Data Analysis
 Before developing a pricing strategy, it is important to understand historical sales patterns and the factors that may influence customer demand
