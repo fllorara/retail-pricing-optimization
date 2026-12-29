@@ -9,6 +9,8 @@ The analysis uses 1,560 store-week observations spanning 104 weeks of historical
 
 The findings can also help Mary's better understand its customers and make more informed pricing and promotional decisions in the future.
 
+*Data Source: Anonymized historical retail sales data provided as part of a graduate-level marketing analytics course. Mary's Supermarket is a fictional name used for presentation purposes.*
+
 ## Key Takeaways
 1. **Recommended retail price:** The model identified **$3.19** as the profit-maximizing retail price across all 15 stores for Week 105, projecting sales of 17,427 bottles, $55,593 in revenue, and **$10,805** in contribution profit
 2. **Projected profit improvement:** Compared with the historical average retail price of $3.60, the recommended price is projected to increase weekly contribution profit by **$2,460 (29.5%)**. Although Mary's would earn less per bottle, the expected increase in sales volume would lead to higher overall profitability
@@ -76,7 +78,7 @@ Adjusted R² and BIC were used to evaluate model fit and complexity, while RMSE 
 </p>
 
 #### Key Findings: 
-- Semi-log models generally performed better than their log-log counterparts
+- Semi-log models showed competitive predictive performance, with M7 achieving the lowest RMSE and MAE among all candidate models
 - Accounting for store-level differences improved predictive accuracy, highlighting the importance of understanding demand across different locations
 - Including prices ending in 9 improved model fit but did not improve predictive accuracy over M7
 - Adding a time trend improved model fit but resulted in larger prediction errors, suggesting that the additional variable did not improve the models' ability to predict future sales
@@ -115,7 +117,7 @@ M9 was selected as the final model because it offers comparable predictive accur
 Based on the optimization results, Mary's should consider implementing a standardized retail price of $3.19 across all 15 stores for Week 105, assuming no promotional activity and a wholesale cost of $2.57 per bottle.
 
 ### III.IV Projected Financial Impact
-*Table III.IV Projected Financial Impact of the Recommended Retail Price (M9)* 
+*Table III.I Projected Financial Impact of the Recommended Retail Price (M9)* 
 <p align="center">
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/eb8891fd-1d67-43b8-9152-c25227f1216b" />
 </p>
@@ -135,7 +137,7 @@ The results highlight an important consideration for Mary's pricing strategy: a 
 - **Test psychological pricing:** Explore whether prices ending in 9 consistently improve customer demand and whether they could be beneficial to the retailer's overall pricing strategy
 
 ## V. Limitations & Future Analysis
-- **Historical sales data:** The models are based on historical relationships and cannot guarantee future results. Testing the recommended price in a few stores before rolling it out across all locations could help validate the projected profit improvement
+- **Historical sales data:** The models identify historical relationships but cannot establish causality or guarantee future results. A controlled pricing pilot in a few stores could help validate the projected profit improvement before rolling out the recommended price across all locations
 - **External market factors:** The analysis does not account for competitor pricing, substitute products, or changing market conditions, which all could affect how customers respond to price changes
 - **Standardized pricing:** The analysis focuses on a single retail price across all 15 stores. Future analysis could explore whether adjusting prices by store or season creates additional profit opportunities
 - **Promotional strategy:** The recommended price assumes no promotional activity. Exploring different combinations of retail prices and promotions could help Mary's better understand when promotions are most profitable
