@@ -1,24 +1,21 @@
-
 # Modeling Methodology
-
 This section provides an overview of the analytical methods used to develop, evaluate, and select a predictive demand model for retail pricing optimization. Detailed model estimation, diagnostic results, and Python implementation are available in the Google Colab notebook.
 
 ## I. Data Preparation & Transformation
-
 *Figure I. Original and Log-Transformed Sales Volume Distributions*
 
 <p align="center">
 <img width="567" height="447" alt="Original and Log-Transformed Sales Volume Distributions" src="https://github.com/user-attachments/assets/274b9e5b-d268-4b0d-bb06-603ebb7822aa" />
 </p>
 
-Weekly sales volume exhibited a heavily right-skewed distribution, with noticeable deviations from normality in the Q-Q plot. Applying a logarithmic transformation reduced skewness and produced a more symmetric distribution, supporting the evaluation of semi-log and log-log regression specifications.
+The original sales volume was highly right-skewed, with most observations concentrated at lower sales volumes and a few exceptionally high observations. This is evident in the histogram, while the QQ plot shows substantial departures from a normal distribution, particularly in the upper tail.
+
+After applying a logarithmic transformation, the distribution became more symmetric, and the QQ plot showed that the observations followed the theoretical normal distribution more closely, although some deviations remained in the tails. This supported exploring semi-log and log-log regression models to better account for differences in sales volume across observations.
 
 ## II. Model Development & Specifications
-
 Based on the exploratory findings, multiple regression models were developed to estimate customer demand. Linear, semi-log, and log-log specifications were evaluated, with additional variables gradually introduced to account for promotional activity, seasonality, store-level differences, psychological pricing, and potential time trends.
 
 **Regression Types**
-
 | Regression Type | Dependent Variable | Price Variable | Interpretation |
 |---|---|---|---|
 | Linear | Sales Volume | Price | Absolute change in sales volume associated with an absolute change in retail price |
@@ -26,7 +23,6 @@ Based on the exploratory findings, multiple regression models were developed to 
 | Log-Log | Log(Sales Volume) | Log(Price) | Percentage change in sales volume associated with a percentage change in retail price |
 
 **Variable Definitions**
-
 | Variable | Type | Description & Purpose |
 |---|---|---|
 | Quant | Continuous | Weekly sales volume in ounces (dependent variable) |
@@ -38,7 +34,6 @@ Based on the exploratory findings, multiple regression models were developed to 
 | Week | Discrete | Weekly observation period; captures potential trends in demand over time |
 
 **Regression Model Specifications**
-
 | Model | Regression Type | Price | Deal | Season | Store | End9 | Week |
 |---|---|---|---|---|---|---|---|
 | M1 | Linear | ✓ | ✓ | — | — | — | — |
@@ -56,13 +51,10 @@ Based on the exploratory findings, multiple regression models were developed to 
 *✓ = Variable included; Log = Log-transformed variable; — = Variable excluded.*
 
 ## III. Model Evaluation & Diagnostics
-
 **Training & Testing Methodology**
-
-The dataset was chronologically divided into a training set (Weeks 1–78) and a testing set (Weeks 79–104), representing a 75/25 split. This approach reflects a realistic forecasting scenario in which historical sales data is used to predict future demand.
+The dataset was chronologically divided into a training set (Weeks 1–78) and a testing set (Weeks 79–104), representing a 75/25 split. The testing set allows us to evaluate how well the models predict sales on data they have not previously seen.
 
 **Evaluation Metrics**
-
 | Metric | Purpose |
 |---|---|
 | Adjusted R² | Evaluates explanatory power while accounting for the number of predictors |
@@ -71,22 +63,19 @@ The dataset was chronologically divided into a training set (Weeks 1–78) and a
 | RMSE | Measures prediction error, with greater weight assigned to larger errors |
 | MAE | Measures the average absolute prediction error |
 
-Greater emphasis was placed on out-of-sample predictive accuracy given the project's pricing optimization objective. In-sample fit metrics were compared among models with the same dependent variable transformation.
+Since the main objective of this project is to predict demand and identify the profit-maximizing price, greater emphasis was placed on predictive accuracy (RMSE and MAE). Adjusted R², AIC, and BIC were used to compare model fit, but only between models that use the same dependent variable (Quant or logQuant).
 
 **Prediction Adjustment & Diagnostics**
+A smearing adjustment was applied to convert predictions from logarithmic models back to the original sales volume scale. Without this adjustment, the predicted sales volume may be underestimated, which could affect the accuracy of the revenue and profit estimates.
 
-A smearing adjustment was applied to back-transform predictions from logarithmic models to the original sales volume scale and reduce retransformation bias.
+Additional model diagnostics were conducted to assess the reliability of the two finalist models (M7 and M9) and determine whether one model was more suitable than the other. Residual plots and Q-Q plots were used to examine the distribution and patterns of prediction errors, while heteroskedasticity tests were used to check whether the error variance was consistent across observations.
 
-Residual analysis and heteroskedasticity tests were also conducted to assess model assumptions. Evidence of heteroskedasticity was identified in both finalist models and was considered a limitation of the analysis.
-
-Detailed regression outputs, diagnostic results, and adjustment calculations are available in the Google Colab notebook.
+Both models showed similar residual patterns and evidence of heteroskedasticity. Since neither model performed noticeably better in the diagnostic tests, greater emphasis was placed on predictive accuracy when selecting the final model. Heteroskedasticity was also taken into consideration as a limitation of the analysis.
 
 ## IV. Price & Profit Optimization
-
 The fitted demand models were used to predict weekly sales volume across a range of candidate retail prices for Week 105. Predicted sales volume was converted into bottles to estimate total revenue and contribution profit across all 15 store locations.
 
 **Pricing Assumptions**
-
 | Parameter | Assumption |
 |---|---|
 | Forecast Period | Week 105 |
@@ -96,7 +85,6 @@ The fitted demand models were used to predict weekly sales volume across a range
 | Promotional Activity | No promotion (Deal = 0) |
 
 **Financial Calculations**
-
 Predicted sales volume, revenue, and contribution profit were calculated for each candidate retail price using the following formulas:
 
 $$
