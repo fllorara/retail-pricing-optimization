@@ -53,6 +53,7 @@ Based on the exploratory findings, multiple regression models were developed to 
 ## III. Model Evaluation & Diagnostics
 **Training & Testing Methodology**
 
+
 The dataset was chronologically divided into a training set (Weeks 1–78) and a testing set (Weeks 79–104), representing a 75/25 split. The testing set allows us to evaluate how well the models predict sales on data they have not previously seen.
 
 **Evaluation Metrics**
