@@ -66,6 +66,7 @@ The dataset was chronologically divided into a training set (Weeks 1–78) and a
 Since the main objective of this project is to predict demand and identify the profit-maximizing price, greater emphasis was placed on predictive accuracy (RMSE and MAE). Adjusted R², AIC, and BIC were used to compare model fit, but only between models that use the same dependent variable (Quant or logQuant).
 
 **Prediction Adjustment & Diagnostics**
+
 A smearing adjustment was applied to convert predictions from logarithmic models back to the original sales volume scale. Without this adjustment, the predicted sales volume may be underestimated, which could affect the accuracy of the revenue and profit estimates.
 
 Additional model diagnostics were conducted to assess the reliability of the two finalist models (M7 and M9) and determine whether one model was more suitable than the other. Residual plots and Q-Q plots were used to examine the distribution and patterns of prediction errors, while heteroskedasticity tests were used to check whether the error variance was consistent across observations.
@@ -85,6 +86,7 @@ The fitted demand models were used to predict weekly sales volume across a range
 | Promotional Activity | No promotion (Deal = 0) |
 
 **Financial Calculations**
+
 Predicted sales volume, revenue, and contribution profit were calculated for each candidate retail price using the following formulas:
 
 $$
