@@ -16,7 +16,7 @@ The findings can also help Mary's better understand its customers and make more 
 2. **Projected profit improvement:** Compared with the historical average retail price of $3.60, the recommended price is projected to increase weekly contribution profit by **$2,460 (29.5%)**. Although Mary's would earn less per bottle, the expected increase in sales volume would lead to higher overall profitability
 3. **Customer price sensitivity:** A $0.10 increase in retail price was associated with a **14.3%** decrease in predicted sales volume, holding other factors constant. Prices ending in 9 were also associated with higher customer demand
 
-**Supporting Documentation**
+**Project Files**
 - [Modeling Methodology](methodology.md) — Detailed model specifications, variable definitions, and statistical methodology
 - [Python Notebook](pricing_analysis.ipynb) — Complete Python analysis, code, and outputs
 
